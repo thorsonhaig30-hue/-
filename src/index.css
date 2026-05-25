@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", "Fredoka", "system-ui", "-apple-system", sans-serif;
+}
+
+/* Custom Bouncy Transitions & Animations for Cute Macaron Feeling */
+@layer utilities {
+  .macaron-shadow {
+    box-shadow: 0 10px 0px 0px rgba(0, 0, 0, 0.05);
+  }
+
+  .macaron-shadow-sm {
+    box-shadow: 0 6px 0px 0px rgba(0, 0, 0, 0.04);
+  }
+
+  /* Screen shake animation for incorrect option selection */
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    15% { transform: translateX(-8px); }
+    30% { transform: translateX(6px); }
+    45% { transform: translateX(-6px); }
+    60% { transform: translateX(4px); }
+    75% { transform: translateX(-2px); }
+    90% { transform: translateX(1px); }
+  }
+
+  .animate-shake {
+    animation: shake 0.45s cubic-bezier(.36,.07,.19,.97) both;
+  }
+
+  /* Pop micro-animation on correct answer */
+  @keyframes cute-pop {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+  }
+
+  .animate-cute-pop {
+    animation: cute-pop 0.3s ease-in-out;
+  }
+
+  /* Soft background wave floating animation */
+  @keyframes soft-float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(1deg); }
+  }
+
+  .animate-soft-float {
+    animation: soft-float 4s ease-in-out infinite;
+  }
+
+  /* Blink animation for mascot */
+  @keyframes mascot-blink {
+    0%, 90%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(0.1); }
+  }
+
+  .animate-mascot-blink {
+    animation: mascot-blink 4s ease-in-out infinite;
+  }
+}
+
+/* Smooth background color transitions */
+body {
+  transition: background-color 0.8s ease-in-out;
+  font-family: var(--font-sans);
+  background-color: #FFF9E6; /* Default warm macaron custard yellow */
+  overflow-x: hidden;
+}

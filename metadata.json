@@ -1,0 +1,6 @@
+{
+  "name": "口算训练器",
+  "description": "专为二年级小学生设计的极简美观、马卡龙配色的口算训练应用。包含加减乘除练习，拥有可爱的交互音效与震动反馈。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
